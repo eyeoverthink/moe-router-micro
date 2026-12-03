@@ -1,0 +1,18 @@
+# MoE Router Micro (`v1.0.0`)
+
+**Zero-dependency Sparse Top-2 Mixture-of-Experts (`8 x [8->16->8]`) trainer for Node.js & browsers with joint end-to-end SGD across gate + active experts, Switch-style `AuxLoss` gradients, and central finite-difference gradient verification.**
+
+- **Live Browser Trainer & Simulator:** https://eyeoverthink.github.io/moe-router-micro/
+
+## Improvements Over Original `Real-Moe-Router-Trained.html` (`GREEN` Extraction)
+
+1. **Joint End-to-End Expert + Gate Backprop:** Propagates cross-entropy gradients through the renormalized Top-2 gate Jacobian into `W_g, b_g` AND into active experts `W1, b1, W2, b2` (no longer frozen).
+2. **Wired Differentiable `AuxLoss`:** Computes Switch-Transformer load-balancing loss $L_{aux} = \lambda \cdot E \sum_i f_i P_i$ and backpropagates $\frac{\partial L_{aux}}{\partial z}$ through the softmax Jacobian into router weights.
+3. **Standard He / Xavier Initialization & Clean Formulas:** Fixes formula notation ($y = \sum_{i \in TopK} \tilde{G}(x)_i E_i(x)$ separate from total scalar loss $L = L_{CE} + \lambda L_{aux}$), fixes off-by-one step counter, and removes stale footer metrics.
+4. **Central Finite-Difference Verification:** Built-in `verifyGradients()` test suite verifies analytical vs numeric gradients to `< 1e-6`.
+
+## Quick Start
+
+```bash
+npm test
+```

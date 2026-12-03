@@ -1,0 +1,19 @@
+{
+  "name": "moe-router-micro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency client-side Sparse Mixture-of-Experts (Top-K MoE) router with end-to-end SGD across gate + all experts, wired load-balancing AuxLoss gradients, and finite-difference gradient verification.",
+  "license": "Apache-2.0",
+  "main": "./src/moe-router.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyeoverthink/moe-router-micro.git"
+  },
+  "homepage": "https://eyeoverthink.github.io/moe-router-micro/",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

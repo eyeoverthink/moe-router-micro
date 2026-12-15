@@ -1,3 +1,7 @@
+<!-- status-badge:start -->
+[![Status: Maintained](https://img.shields.io/badge/status-Maintained-blue)](#current-status-dec-14-2026) [![ci.yml](https://github.com/eyeoverthink/moe-router-micro/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eyeoverthink/moe-router-micro/actions/workflows/ci.yml)
+<!-- status-badge:end -->
+
 # MoE Router Micro (`v1.0.0`)
 
 **Zero-dependency Sparse Top-2 Mixture-of-Experts (`8 x [8->16->8]`) trainer for Node.js & browsers with joint end-to-end SGD across gate + active experts, Switch-style `AuxLoss` gradients, and central finite-difference gradient verification.**

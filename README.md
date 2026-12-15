@@ -16,3 +16,11 @@
 ```bash
 npm test
 ```
+
+## GitHub Pages deployment
+
+Before the first deployment, enable GitHub Pages in the repository's **Settings → Pages**
+and select **GitHub Actions** as the build and deployment source. The Pages workflow
+deploys `docs/` when it or the workflow changes on `main`. If a deployment fails
+because Pages was not configured, configure it and run **Deploy GitHub Pages**
+manually from the **Actions** tab.

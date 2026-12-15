@@ -2,6 +2,15 @@
 
 **Zero-dependency Sparse Top-2 Mixture-of-Experts (`8 x [8->16->8]`) trainer for Node.js & browsers with joint end-to-end SGD across gate + active experts, Switch-style `AuxLoss` gradients, and central finite-difference gradient verification.**
 
+<!-- status-2026-12-14:start -->
+## Current status (Dec 14, 2026)
+
+- **What it is:** A zero-dependency sparse Top-2 mixture-of-experts router trainer for Node.js and browsers (v1.0.0).
+- **Live / maintained:** Live and maintained: https://eyeoverthink.github.io/moe-router-micro/
+- **Just merged:** #1, README section on setting up GitHub Pages deployment.
+- **Open PRs pending:** None.
+<!-- status-2026-12-14:end -->
+
 - **Live Browser Trainer & Simulator:** https://eyeoverthink.github.io/moe-router-micro/
 
 ## Improvements Over Original `Real-Moe-Router-Trained.html` (`GREEN` Extraction)
